@@ -1,0 +1,6 @@
+{
+  "name": "Sorry Bristi",
+  "description": "An animated rainy blue sky apology hero page for Bristi from Bibek.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
